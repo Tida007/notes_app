@@ -1,0 +1,29 @@
+# ----Python Enviroment -----
+
+.venv/
+env/
+venv/
+ENV/
+
+# ------ Python Bytecode -------
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ----  Security & Config--------
+
+.env
+auth_token.txt
+.alembic.ini/
+
+# --------- Databases ---------
+*.db
+*.sqlite3
+
+# ------- IDEs & OS -------
+
+.vscode/
+.idea/
+.DS_Store
